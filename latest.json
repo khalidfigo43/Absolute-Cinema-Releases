@@ -1,11 +1,11 @@
 {
-    "versionName":  "1.0.12",
-    "versionCode":  13,
-    "apkUrl":  "https://raw.githubusercontent.com/khalidfigo43/Absolute-Cinema-Releases/main/apk/absolute-cinema-1.0.12-13.apk",
-    "sha256":  "58240dd9380997b8984f15a90556851a4f5a1197c637d498bfb7c09509bbd5fd",
-    "sizeBytes":  24191890,
-    "notes":  "مصادر جديدة (أكوام، كيو فيلم، أنمي ركو)، ترجمة عربي تلقائية للأنمي في المشغل ومع التحميل، كارت واحد لكل عمل من كل المصادر، وأسماء ملفات أوضح.",
+    "versionName":  "1.0.13",
+    "versionCode":  14,
+    "apkUrl":  "https://raw.githubusercontent.com/khalidfigo43/Absolute-Cinema-Releases/main/apk/absolute-cinema-1.0.13-14.apk",
+    "sha256":  "62eff2bd9be6cca1c3807cf357715937e3ba64ddd5756db20ae6928abaa28169",
+    "sizeBytes":  24323526,
+    "notes":  "السيرفرات بتظهر أول بأول، والمشغل بيستنى السيرفرات الجديدة بدل ما يفشل، عرض على الشاشة الذكية (كاست)، والشاشة مبتطفيش وإنت بتتفرج، وتصليح سيرفرات Demons Crest.",
     "mandatory":  false,
     "minVersionCode":  0,
-    "publishedAt":  "2026-11-14T11:04:06Z"
+    "publishedAt":  "2026-12-10T16:54:56Z"
 }
