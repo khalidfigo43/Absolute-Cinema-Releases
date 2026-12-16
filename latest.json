@@ -1,11 +1,11 @@
 {
-    "versionName":  "1.0.17",
-    "versionCode":  18,
-    "apkUrl":  "https://raw.githubusercontent.com/khalidfigo43/Absolute-Cinema-Releases/main/apk/absolute-cinema-1.0.17-18.apk",
-    "sha256":  "0336f2d6665b786d834fea7765e7e7a642fc44902ab01b8fe3490836e32f299c",
-    "sizeBytes":  24750665,
-    "notes":  "إشعارات الحلقات الجديدة لمسلسلات المفضلة، التحكم في شكل الترجمة وتوقيتها، تحميل المصارعة بسرعة أعلى، وكلمة \"الجزء\" بدل \"الحلقة\" في المصارعة.",
-    "mandatory":  false,
-    "minVersionCode":  0,
-    "publishedAt":  "2026-12-13T16:34:50Z"
+    "versionName": "1.0.18",
+    "versionCode": 19,
+    "apkUrl": "https://raw.githubusercontent.com/khalidfigo43/Absolute-Cinema-Releases/main/apk/absolute-cinema-1.0.18-19.apk",
+    "sha256": "e8cae34b261b8a96b4cbe9dfe0cee4fb0792335542b21fe3824467d98a657aa4",
+    "sizeBytes": 24750757,
+    "notes": "أزرار تحكم كاملة في الشاشة أثناء العرض على التلفزيون (إيقاف مؤقت، تقديم وتأخير، شريط الوقت)، والتقديم 10 ثواني ورا بعض بقى سريع من غير وقفة.",
+    "mandatory": false,
+    "minVersionCode": 0,
+    "publishedAt": "2026-12-16T16:24:24Z"
 }
