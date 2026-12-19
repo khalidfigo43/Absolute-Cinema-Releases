@@ -1,11 +1,11 @@
 {
-    "versionName": "1.0.18",
-    "versionCode": 2019,
-    "apkUrl": "https://raw.githubusercontent.com/khalidfigo43/Absolute-Cinema-Releases/main/apk/absolute-cinema-1.0.18-19.apk",
-    "sha256": "e8cae34b261b8a96b4cbe9dfe0cee4fb0792335542b21fe3824467d98a657aa4",
-    "sizeBytes": 24750757,
-    "notes": "أزرار تحكم كاملة في الشاشة أثناء العرض على التلفزيون (إيقاف مؤقت، تقديم وتأخير، شريط الوقت)، والتقديم 10 ثواني ورا بعض بقى سريع من غير وقفة.",
-    "mandatory": false,
-    "minVersionCode": 0,
-    "publishedAt": "2026-12-16T16:24:24Z"
+    "versionName":  "1.0.19",
+    "versionCode":  2020,
+    "apkUrl":  "https://raw.githubusercontent.com/khalidfigo43/Absolute-Cinema-Releases/main/apk/absolute-cinema-1.0.19-20.apk",
+    "sha256":  "fe2d1b3b17a93a8d627d22ee001e61f63e2c9e91fa0c701c41c528a51ee4dd9f",
+    "sizeBytes":  24685333,
+    "notes":  "البحث رجع يظهر اقتراحات بالصور، ونتائجه بقت مظبوطة من غير أقسام أو حاجات ملهاش علاقة. دبل تاب يمين أو شمال في المشغل للتقديم أو التأخير 10 ثواني، وكل ضغطة بعدها بتزود على طول، وده شغال كمان وانت بتعرض على الشاشة. وكمان رجّعنا مصادر كانت واقفة.",
+    "mandatory":  false,
+    "minVersionCode":  0,
+    "publishedAt":  "2026-12-19T18:48:55Z"
 }
