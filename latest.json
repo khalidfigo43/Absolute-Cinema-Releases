@@ -1,11 +1,11 @@
 {
-    "versionName":  "1.0.20",
-    "versionCode":  2021,
-    "apkUrl":  "https://raw.githubusercontent.com/khalidfigo43/Absolute-Cinema-Releases/main/apk/absolute-cinema-1.0.20-21.apk",
-    "sha256":  "5f3f0cee57e41e0681ee5009d878df39153e0dd1b1e441da4d2a80a07d0c8577",
+    "versionName":  "1.0.21",
+    "versionCode":  2022,
+    "apkUrl":  "https://raw.githubusercontent.com/khalidfigo43/Absolute-Cinema-Releases/main/apk/absolute-cinema-1.0.21-22.apk",
+    "sha256":  "0d6de56638bef8846c5e4ceb22287883a60bdbecef22c55d3ed9a33a6b76249b",
     "sizeBytes":  24685333,
-    "notes":  "لو فيديو مش راضي يشتغل في المشغل (زي المصارعة)، هيظهر زرار جديد: شغّل من صفحة السيرفر، والفيديو هيشتغل جوه التطبيق من غير إعلانات تفتح. ومعاه كل تحسينات البحث والدبل تاب.",
+    "notes":  "البحث رجع زي ما كان: بيجيب المسلسل نفسه مش حلقات منه، ومن غير الأقسام اللي كانت بتظهر.",
     "mandatory":  false,
     "minVersionCode":  0,
-    "publishedAt":  "2026-12-19T18:55:06Z"
+    "publishedAt":  "2026-12-20T16:40:49Z"
 }
