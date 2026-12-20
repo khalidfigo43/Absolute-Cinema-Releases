@@ -1,11 +1,11 @@
 {
-    "versionName":  "1.0.21",
-    "versionCode":  2022,
-    "apkUrl":  "https://raw.githubusercontent.com/khalidfigo43/Absolute-Cinema-Releases/main/apk/absolute-cinema-1.0.21-22.apk",
-    "sha256":  "0d6de56638bef8846c5e4ceb22287883a60bdbecef22c55d3ed9a33a6b76249b",
+    "versionName":  "1.0.22",
+    "versionCode":  2023,
+    "apkUrl":  "https://raw.githubusercontent.com/khalidfigo43/Absolute-Cinema-Releases/main/apk/absolute-cinema-1.0.22-23.apk",
+    "sha256":  "0f6be6122ff4d75904afd5fd7e23a1296c6abea2beae0671286dfe7d02e08103",
     "sizeBytes":  24685333,
-    "notes":  "البحث رجع زي ما كان: بيجيب المسلسل نفسه مش حلقات منه، ومن غير الأقسام اللي كانت بتظهر.",
+    "notes":  "رجوع مصادر موفيز لاند وإيجي بست وأنمي ركو وأكوام للشغل بعد ما غيّرت عناوينها",
     "mandatory":  false,
     "minVersionCode":  0,
-    "publishedAt":  "2026-12-20T16:40:49Z"
+    "publishedAt":  "2026-12-20T17:49:48Z"
 }
