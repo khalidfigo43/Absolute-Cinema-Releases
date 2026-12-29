@@ -1,11 +1,11 @@
 {
-    "versionName":  "1.0.22",
-    "versionCode":  2023,
-    "apkUrl":  "https://raw.githubusercontent.com/khalidfigo43/Absolute-Cinema-Releases/main/apk/absolute-cinema-1.0.22-23.apk",
-    "sha256":  "0f6be6122ff4d75904afd5fd7e23a1296c6abea2beae0671286dfe7d02e08103",
-    "sizeBytes":  24685333,
-    "notes":  "رجوع مصادر موفيز لاند وإيجي بست وأنمي ركو وأكوام للشغل بعد ما غيّرت عناوينها",
-    "mandatory":  false,
-    "minVersionCode":  0,
-    "publishedAt":  "2026-12-20T17:49:48Z"
+    "versionName": "1.0.23",
+    "versionCode": 2024,
+    "apkUrl": "https://raw.githubusercontent.com/khalidfigo43/Absolute-Cinema-Releases/main/apk/absolute-cinema-1.0.23-24.apk",
+    "sha256": "a460ce37c63225f2250d695594d9edc85a9f50af2aee77077c9c481889c3ca6f",
+    "sizeBytes": 24685165,
+    "notes": "تحسين العرض على التلفزيون: تشغيل أثبت، والرجوع لمكان ما وقفت، ورسائل أوضح لو حاجة فشلت",
+    "mandatory": false,
+    "minVersionCode": 0,
+    "publishedAt": "2026-12-29T22:52:16Z"
 }
