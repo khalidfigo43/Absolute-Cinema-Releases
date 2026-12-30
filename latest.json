@@ -1,11 +1,11 @@
 {
-    "versionName": "1.0.24",
-    "versionCode": 2025,
-    "apkUrl": "https://raw.githubusercontent.com/khalidfigo43/Absolute-Cinema-Releases/main/apk/absolute-cinema-1.0.24-25.apk",
-    "sha256": "17ac77b94d39ec04b0062d2b9e7ae57ec7de7a23a728b9d7169cfba7dcc0191d",
-    "sizeBytes": 24750701,
-    "notes": "العرض على التلفزيون: دعم أحسن لشاشات LG والسيرفرات اللي كانت بترفض تشتغل",
+    "versionName": "1.0.30",
+    "versionCode": 2031,
+    "apkUrl": "https://raw.githubusercontent.com/khalidfigo43/Absolute-Cinema-Releases/main/apk/absolute-cinema-1.0.30-31.apk",
+    "sha256": "efa6c0b78e8296b44db118350859da81b9806ded63fee5d72a42bdc75ceeb213",
+    "sizeBytes": 26018609,
+    "notes": "• زرار جديد لاختيار جودة الفيديو أو تلقائي حسب النت\n• شكل زجاجي جديد وحركة أنعم في ستايل \"زجاج سائل\"\n• تحسين العرض على التلفزيون والتقديم فيه\n• البحث مابقاش يعرض برامج الكمبيوتر والألعاب\n• أسماء آخر صف في الرئيسية بقت ظاهرة",
     "mandatory": false,
     "minVersionCode": 0,
-    "publishedAt": "2026-12-30T00:32:56Z"
+    "publishedAt": "2026-12-30T22:44:16Z"
 }
