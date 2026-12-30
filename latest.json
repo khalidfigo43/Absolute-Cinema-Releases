@@ -1,11 +1,11 @@
 {
-    "versionName": "1.0.23",
-    "versionCode": 2024,
-    "apkUrl": "https://raw.githubusercontent.com/khalidfigo43/Absolute-Cinema-Releases/main/apk/absolute-cinema-1.0.23-24.apk",
-    "sha256": "a460ce37c63225f2250d695594d9edc85a9f50af2aee77077c9c481889c3ca6f",
-    "sizeBytes": 24685165,
-    "notes": "تحسين العرض على التلفزيون: تشغيل أثبت، والرجوع لمكان ما وقفت، ورسائل أوضح لو حاجة فشلت",
+    "versionName": "1.0.24",
+    "versionCode": 2025,
+    "apkUrl": "https://raw.githubusercontent.com/khalidfigo43/Absolute-Cinema-Releases/main/apk/absolute-cinema-1.0.24-25.apk",
+    "sha256": "17ac77b94d39ec04b0062d2b9e7ae57ec7de7a23a728b9d7169cfba7dcc0191d",
+    "sizeBytes": 24750701,
+    "notes": "العرض على التلفزيون: دعم أحسن لشاشات LG والسيرفرات اللي كانت بترفض تشتغل",
     "mandatory": false,
     "minVersionCode": 0,
-    "publishedAt": "2026-12-29T22:52:16Z"
+    "publishedAt": "2026-12-30T00:32:56Z"
 }
